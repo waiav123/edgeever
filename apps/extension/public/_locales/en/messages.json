@@ -14,15 +14,6 @@
   "platformZhihu": {
     "message": "Zhihu"
   },
-  "saveBookmark": {
-    "message": "Save bookmark"
-  },
-  "defaultCaptureMode": {
-    "message": "Default action"
-  },
-  "savingBookmark": {
-    "message": "Saving bookmark…"
-  },
   "saveCurrentPage": {
     "message": "Clip current page"
   },
